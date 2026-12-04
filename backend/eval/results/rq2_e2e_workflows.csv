@@ -1,0 +1,5 @@
+workflow,config,verification_ms,total_workflow_ms,verification_share_pct
+Detector (10 users x 20 queries),B1,213.73,246.16,86.8
+Detector (10 users x 20 queries),B2,218.33,246.16,88.7
+Clusterer (200 queries),B1,235.63,296.9,79.4
+Clusterer (200 queries),B2,212.32,296.9,71.5
